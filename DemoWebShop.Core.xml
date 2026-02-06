@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>DemoWebShop.Core</name>
+    </assembly>
+    <members>
+        <member name="M:DemoWebShop.WorkflowRunnerService.CoverageMergeHelperWorkflow(System.String,System.Int64,System.Boolean)">
+            <summary>
+            Invokes the CoverageMergeHelperWorkflow.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:DemoWebShop.WorkflowRunnerService.DemoLogin(System.String,System.String,System.Boolean)">
+            <summary>
+            Invokes the DemoLogin.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+        <member name="M:DemoWebShop.WorkflowRunnerService.TestCase(System.Boolean)">
+            <summary>
+            Invokes the TestCase.xaml
+            </summary>
+            <param name="isolated">Indicates whether to isolate executions (run them within a different process)</param>
+        </member>
+    </members>
+</doc>

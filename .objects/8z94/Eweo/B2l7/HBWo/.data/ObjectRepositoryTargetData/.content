@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EmaT5rBuLkuaamjPu6VKtQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="demowebshop.tricentis.com/login" CVScreenId="00f0f52a-96fc-4823-b5f4-6a690685e88b" CvElementArea="1045, 655, 55, 25" CvTextArea="1053, 661, 36, 14" CvTextArgument="Log in" CvType="Button" DesignTimeRectangle="1046, 657, 52, 22" DesignTimeScaleFactor="1" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Log in' tag='INPUT' type='submit' /&gt;" Guid="e1fbf952-735a-4133-9572-67df6c904772" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Demo Web Shop. Login' /&gt;" SearchSteps="Selector, CV" Version="V6">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="00f0f52a-96fc-4823-b5f4-6a690685e88b" CvTextArea="800, 504, 37, 12" CvTextArgument="Email:" CvType="Text" DesignTimeRectangle="801, 504, 100, 14" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='LABEL' type='' class='' aaname='Email:' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Email:' /&gt;" Guid="d62d46f2-f33c-4db6-80e9-06ea7e985402" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="d2e5ae530204afbcbf6edc8ce136eae6.png" xmlns="">07YyWqssWxUyEcTY6EoQFVg</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

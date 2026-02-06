@@ -1,0 +1,15 @@
+﻿{
+  "Name": "WebShop",
+  "Type": "Screen",
+  "Id": "B2l7tmPAUUKTHTzRpM2IjQ",
+  "Reference": "0I4CeFqFr0San2595Djf-w/B2l7tmPAUUKTHTzRpM2IjQ",
+  "ParentRef": "0I4CeFqFr0San2595Djf-w/Eweo_JSB7UqWViYZ_UdnGw",
+  "Created": "2026-01-29T11:00:00.2658643Z",
+  "Updated": "2026-01-29T11:00:10.7464209Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "StoreUrl": "https://cloud.uipath.com/avishhxpydur/DefaultTenant/dataservice_/entities",
+  "Entities": [
+    {
+      "Id": "77599121-6202-f111-832f-0022489d7f69",
+      "Name": "LoginCredential",
+      "DisplayName": "Login_Credential",
+      "Description": "",
+      "CreateTime": "2026-02-05T07:13:13.003Z",
+      "UpdateTime": "2026-02-05T07:13:13.19Z",
+      "Fields": [
+        {
+          "Id": "81599121-6202-f111-832f-0022489d7f69",
+          "Name": "Email",
+          "DisplayName": "Email",
+          "Description": "",
+          "CreateTime": "2026-02-05T07:13:13.103Z",
+          "UpdateTime": "2026-02-05T07:13:13.103Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsEncrypted": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "82599121-6202-f111-832f-0022489d7f69",
+          "Name": "Password",
+          "DisplayName": "Password",
+          "Description": "",
+          "CreateTime": "2026-02-05T07:13:13.19Z",
+          "UpdateTime": "2026-02-05T07:13:13.19Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 200,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": false,
+          "IsEncrypted": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "b0d2ef90-c415-4503-9add-18f6588dc5ad",
+          "Name": "CreatedBy",
+          "DisplayName": "CreatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:13.02Z",
+          "UpdateTime": "2026-02-05T07:13:13.02Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": {
+            "Name": "SystemUser",
+            "Id": "6f599121-6202-f111-832f-0022489d7f69",
+            "FolderId": "00000000-0000-0000-0000-000000000000"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "6af6b5e2-fd86-4b68-b282-2005fad3cf80",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:13.02Z",
+          "UpdateTime": "2026-02-05T07:13:13.02Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "ebab47ac-c80b-42f2-a0cc-5798ed257531",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:13.02Z",
+          "UpdateTime": "2026-02-05T07:13:13.02Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "caf847aa-be4b-4b26-ad8e-7640bef49b04",
+          "Name": "UpdatedBy",
+          "DisplayName": "UpdatedBy",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:13.02Z",
+          "UpdateTime": "2026-02-05T07:13:13.02Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": false,
+          "ReferenceEntity": {
+            "Name": "SystemUser",
+            "Id": "6f599121-6202-f111-832f-0022489d7f69",
+            "FolderId": "00000000-0000-0000-0000-000000000000"
+          },
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Relationship",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "a42f5b5a-6a0a-4090-b31a-e15089a16def",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:13.02Z",
+          "UpdateTime": "2026-02-05T07:13:13.02Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 3,
+      "FolderId": "00000000-0000-0000-0000-000000000000",
+      "EntityType": "Entity"
+    },
+    {
+      "Id": "6f599121-6202-f111-832f-0022489d7f69",
+      "Name": "SystemUser",
+      "DisplayName": "System Users",
+      "Description": "Contains Automation Cloud users and groups that have ever had roles assigned, or accessed Data Service",
+      "CreateTime": "2026-02-05T07:13:12.907Z",
+      "UpdateTime": "2026-02-05T07:13:12.907Z",
+      "Fields": [
+        {
+          "Id": "d3222fa1-af90-4969-82be-13feb1f9acc4",
+          "Name": "Type",
+          "DisplayName": "Type",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:12.923Z",
+          "UpdateTime": "2026-02-05T07:13:12.923Z",
+          "SqlType": {
+            "Name": "INT",
+            "LengthLimit": null,
+            "MaxValue": 9007199254740991.0,
+            "MinValue": -9007199254740991.0,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "ChoiceSetSingle",
+          "ReferenceChoiceSet": {
+            "Name": "UserType",
+            "Id": "68599121-6202-f111-832f-0022489d7f69",
+            "FolderId": "00000000-0000-0000-0000-000000000000"
+          },
+          "IsAttachment": false
+        },
+        {
+          "Id": "c85345d8-b874-478a-bb63-23ec8c8fda08",
+          "Name": "UpdateTime",
+          "DisplayName": "UpdateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:12.923Z",
+          "UpdateTime": "2026-02-05T07:13:12.923Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "6a7a6275-01f8-446d-a3f2-3fc63973a69a",
+          "Name": "Email",
+          "DisplayName": "E-mail",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:12.923Z",
+          "UpdateTime": "2026-02-05T07:13:12.923Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 512,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": false,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "5c9aaa15-36b2-4b41-bde2-5ea86514dc92",
+          "Name": "Id",
+          "DisplayName": "Id",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:12.923Z",
+          "UpdateTime": "2026-02-05T07:13:12.923Z",
+          "SqlType": {
+            "Name": "UNIQUEIDENTIFIER",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "b395a63a-a68f-44ac-9010-a4d6899a14c3",
+          "Name": "CreateTime",
+          "DisplayName": "CreateTime",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:12.923Z",
+          "UpdateTime": "2026-02-05T07:13:12.923Z",
+          "SqlType": {
+            "Name": "DATETIMEOFFSET",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "dc0a05f6-3226-49e9-ae28-a91f975f4658",
+          "Name": "IsActive",
+          "DisplayName": "IsActive",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:12.923Z",
+          "UpdateTime": "2026-02-05T07:13:12.923Z",
+          "SqlType": {
+            "Name": "BIT",
+            "LengthLimit": null,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        },
+        {
+          "Id": "f40f3d04-1308-450e-9e29-f8128286ef88",
+          "Name": "Name",
+          "DisplayName": "Name",
+          "Description": "System built-in field",
+          "CreateTime": "2026-02-05T07:13:12.923Z",
+          "UpdateTime": "2026-02-05T07:13:12.923Z",
+          "SqlType": {
+            "Name": "NVARCHAR",
+            "LengthLimit": 512,
+            "MaxValue": null,
+            "MinValue": null,
+            "DecimalPrecision": null
+          },
+          "IsSystemField": true,
+          "IsEncrypted": false,
+          "IsRequired": true,
+          "ReferenceEntity": null,
+          "ReferenceType": "ManyToOne",
+          "FieldDisplayType": "Basic",
+          "ReferenceChoiceSet": null,
+          "IsAttachment": false
+        }
+      ],
+      "RecordCount": 6,
+      "FolderId": "00000000-0000-0000-0000-000000000000",
+      "EntityType": "SystemEntity"
+    }
+  ],
+  "Namespace": "DemoWebShop",
+  "EntitiesJson": "{\"entities\":[{\"name\":\"LoginCredential\",\"displayName\":\"Login_Credential\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"description\":\"\",\"folderId\":\"00000000-0000-0000-0000-000000000000\",\"fields\":[{\"id\":\"81599121-6202-f111-832f-0022489d7f69\",\"name\":\"Email\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Email\",\"description\":\"\",\"createTime\":\"2026-02-05T07:13:13.103Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:13.103Z\",\"updatedBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"82599121-6202-f111-832f-0022489d7f69\",\"name\":\"Password\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":200},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Password\",\"description\":\"\",\"createTime\":\"2026-02-05T07:13:13.19Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:13.19Z\",\"updatedBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"b0d2ef90-c415-4503-9add-18f6588dc5ad\",\"name\":\"CreatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_CreatedBy_4a815fcb-0edb-4b0f-9d61-80e5f87d2824\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"folderId\":\"00000000-0000-0000-0000-000000000000\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"6f599121-6202-f111-832f-0022489d7f69\"},\"referenceField\":{\"id\":\"f40f3d04-1308-450e-9e29-f8128286ef88\",\"definition\":{\"id\":\"f40f3d04-1308-450e-9e29-f8128286ef88\",\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:13.02Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:13.02Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"6af6b5e2-fd86-4b68-b282-2005fad3cf80\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:13.02Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:13.02Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"ebab47ac-c80b-42f2-a0cc-5798ed257531\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:13.02Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:13.02Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"caf847aa-be4b-4b26-ad8e-7640bef49b04\",\"name\":\"UpdatedBy\",\"isPrimaryKey\":false,\"isForeignKey\":true,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceName\":\"fk_UpdatedBy_471bdae4-9861-4708-b5e4-fad96a9cef28\",\"referenceEntity\":{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"folderId\":\"00000000-0000-0000-0000-000000000000\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"6f599121-6202-f111-832f-0022489d7f69\"},\"referenceField\":{\"id\":\"f40f3d04-1308-450e-9e29-f8128286ef88\",\"definition\":{\"id\":\"f40f3d04-1308-450e-9e29-f8128286ef88\",\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"Name\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":false,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdatedBy\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:13.02Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:13.02Z\",\"isSystemField\":true,\"fieldDisplayType\":\"Relationship\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"a42f5b5a-6a0a-4090-b31a-e15089a16def\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:13.02Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:13.02Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":3,\"storageSizeInMB\":0.140625,\"usedStorageSizeInMB\":0.03125,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"77599121-6202-f111-832f-0022489d7f69\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"createTime\":\"2026-02-05T07:13:13.003Z\",\"updateTime\":\"2026-02-05T07:13:13.19Z\",\"updatedBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\"},{\"name\":\"SystemUser\",\"displayName\":\"System Users\",\"entityTypeId\":3,\"entityType\":\"SystemEntity\",\"description\":\"Contains Automation Cloud users and groups that have ever had roles assigned, or accessed Data Service\",\"folderId\":\"00000000-0000-0000-0000-000000000000\",\"fields\":[{\"id\":\"d3222fa1-af90-4969-82be-13feb1f9acc4\",\"name\":\"Type\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceChoiceSet\":{\"name\":\"UserType\",\"entityTypeId\":0,\"entityType\":\"Entity\",\"folderId\":\"00000000-0000-0000-0000-000000000000\",\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"68599121-6202-f111-832f-0022489d7f69\"},\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"INT\",\"maxValue\":9007199254740991.0,\"minValue\":-9007199254740991.0},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Type\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":true,\"fieldDisplayType\":\"ChoiceSetSingle\",\"choiceSetId\":\"68599121-6202-f111-832f-0022489d7f69\",\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"c85345d8-b874-478a-bb63-23ec8c8fda08\",\"name\":\"UpdateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"UpdateTime\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"6a7a6275-01f8-446d-a3f2-3fc63973a69a\",\"name\":\"Email\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":false,\"isEncrypted\":false,\"displayName\":\"E-mail\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"5c9aaa15-36b2-4b41-bde2-5ea86514dc92\",\"name\":\"Id\",\"isPrimaryKey\":true,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"UNIQUEIDENTIFIER\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Id\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"b395a63a-a68f-44ac-9010-a4d6899a14c3\",\"name\":\"CreateTime\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"DATETIMEOFFSET\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"CreateTime\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"dc0a05f6-3226-49e9-ae28-a91f975f4658\",\"name\":\"IsActive\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"BIT\"},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"IsActive\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false},{\"id\":\"f40f3d04-1308-450e-9e29-f8128286ef88\",\"name\":\"Name\",\"isPrimaryKey\":false,\"isForeignKey\":false,\"isExternalField\":false,\"isHiddenField\":false,\"fieldCategoryId\":0,\"isUnique\":false,\"referenceType\":\"ManyToOne\",\"sqlType\":{\"name\":\"NVARCHAR\",\"lengthLimit\":512},\"isRequired\":true,\"isEncrypted\":false,\"displayName\":\"Name\",\"description\":\"System built-in field\",\"createTime\":\"2026-02-05T07:13:12.923Z\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"updateTime\":\"2026-02-05T07:13:12.923Z\",\"isSystemField\":true,\"isAttachment\":false,\"isRbacEnabled\":false,\"isModelReserved\":false}],\"recordCount\":6,\"storageSizeInMB\":0.070312,\"usedStorageSizeInMB\":0.015625,\"isRbacEnabled\":false,\"invalidIdentifiers\":[],\"isModelReserved\":false,\"id\":\"6f599121-6202-f111-832f-0022489d7f69\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"createTime\":\"2026-02-05T07:13:12.907Z\",\"updateTime\":\"2026-02-05T07:13:12.907Z\",\"updatedBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\"}],\"choicesets\":[{\"id\":\"68599121-6202-f111-832f-0022489d7f69\",\"name\":\"UserType\",\"displayName\":\"User Type\",\"description\":\"Denotes the type of user record in the System User entity\",\"folderId\":\"00000000-0000-0000-0000-000000000000\",\"createdBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"createTime\":\"2026-02-05T07:13:12.84Z\",\"updateTime\":\"2026-02-05T07:13:12.84Z\",\"updatedBy\":\"b73353e0-b3b6-404a-9df4-7d5d55b26ec4\",\"isModelReserved\":false,\"data\":[{\"DisplayName\":\"User\",\"Name\":\"User\",\"NumberId\":0},{\"DisplayName\":\"Robot\",\"Name\":\"Robot\",\"NumberId\":2},{\"DisplayName\":\"Group\",\"Name\":\"Group\",\"NumberId\":1},{\"DisplayName\":\"Application\",\"Name\":\"Application\",\"NumberId\":3}]}]}",
+  "SelectedEntitiesNames": [
+    "LoginCredential"
+  ]
+}

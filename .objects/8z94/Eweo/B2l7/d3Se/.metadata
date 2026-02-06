@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Username",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "d3SeM96nkESd9I-eZkQpow",
+  "Reference": "0I4CeFqFr0San2595Djf-w/d3SeM96nkESd9I-eZkQpow",
+  "ParentRef": "0I4CeFqFr0San2595Djf-w/B2l7tmPAUUKTHTzRpM2IjQ",
+  "Created": "2026-01-29T11:03:26.4376826Z",
+  "Updated": "2026-01-29T11:03:26.4376826Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

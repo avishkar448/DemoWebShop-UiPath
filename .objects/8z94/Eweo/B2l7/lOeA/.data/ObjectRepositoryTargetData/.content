@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wxDJQg7jxkusjxa2YSRcEQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="demowebshop.tricentis.com" CVScreenId="49be0030-68c9-454a-8d7e-876e95b5e0ce" CvTextArea="922, 251, 34, 14" CvTextArgument="Log in" CvType="Text" DesignTimeRectangle="913, 251, 43, 19" DesignTimeScaleFactor="1" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='ico-login' tag='A' /&gt;" Guid="d0a159eb-5f30-48c6-9537-e875ba87749e" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Demo Web Shop' /&gt;" SearchSteps="Selector, CV" Version="V6">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="49be0030-68c9-454a-8d7e-876e95b5e0ce" CvTextArea="855, 251, 47, 14" CvTextArgument="Register" CvType="Text" DesignTimeRectangle="846, 251, 55, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='ico-register' tag='A' type='' aaname='Register' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Register' /&gt;" Guid="988ecaf5-4751-4804-a954-381631a0909f" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="32188562bd71513cdf6a3b1aedba9b60.png" xmlns="">0VvrRcSTytkGFI5tlQwpEdQ</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

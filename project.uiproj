@@ -1,0 +1,6 @@
+{
+  "Name": "DemoWebShop",
+  "ProjectType": "Tests",
+  "Description": "Demo Web Shop Login testing ",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Log in",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "lOeAmT2uCUmkO7WX0ujI_g",
+  "Reference": "0I4CeFqFr0San2595Djf-w/lOeAmT2uCUmkO7WX0ujI_g",
+  "ParentRef": "0I4CeFqFr0San2595Djf-w/B2l7tmPAUUKTHTzRpM2IjQ",
+  "Created": "2026-01-29T11:03:26.1043494Z",
+  "Updated": "2026-01-29T11:03:26.1043494Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

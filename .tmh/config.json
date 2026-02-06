@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://cloud.uipath.com/avishhxpydur/defaulttenant/testmanager_",
+  "defaultProject": {
+    "id": "a9298e72-6271-0000-9b27-0b49355f57f3",
+    "name": "SoftwareTesting",
+    "key": "STX"
+  }
+}
